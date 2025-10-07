@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="vi">
+    <head>
+        <meta charset="UTF-8">
+        <title>Bảng điểm học sinh</title>
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                background: #fff;
+                margin: 40px;
+            }
+
+            .menu {
+                background-color: #333;
+                padding: 10px 0;
+                display: flex;
+                justify-content: flex-start;
+            }
+
+            .menu a {
+                color: white;
+                text-decoration: none;
+                margin: 0 20px;
+                font-weight: bold;
+            }
+
+            .info-container {
+                display: flex;
+                gap: 20px;
+                margin-top: 20px;
+            }
+
+            .info-box {
+                background-color: #d9f4ff;
+                padding: 20px 40px;
+                border-radius: 10px;
+                box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+                font-weight: bold;
+            }
+
+            .notification {
+                position: absolute;
+                top: 130px;
+                right: 100px;
+                border: 1px solid  #777;
+                font-weight: bold;
+            }
+
+            .notify {
+                background-color: yellow;
+                padding: 10px 20px;
+                text-align: center;
+            }
+
+            .support {
+                background-color: #bde5f1;
+                padding: 20px;
+                text-align: center;
+            }
+
+            table {
+                width: 60%;
+                margin-top: 10%;
+                border-collapse: collapse;
+                text-align: center;
+            }
+
+            th {
+                background-color: #32a825;
+                color: white;
+                padding: 10px;
+            }
+
+            td {
+                border: 1px solid #ccc;
+                padding: 10px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="menu">
+            <a href="#">Trang chủ</a>
+            <a href="#">Bảng điểm</a>
+            <a href="#">Liên hệ</a>
+        </div>
+
+        <div class="info-container">
+            <div class="info-box">Sĩ số: 40</div>
+            <div class="info-box">Điểm cao: 9.5</div>
+            <div class="info-box">TB: 7.2</div>
+        </div>
+
+        <table>
+            <tr>
+                <th>Họ tên</th>
+                <th>Toán</th>
+                <th>Văn</th>
+            </tr>
+             <tr>
+                <th>Nguyễn An</th>
+                <th>9</th>
+                <th>8</th>
+            </tr>
+             <tr>
+                <th>Trần Bình</th>
+                <th>9</th>
+                <th>8</th>
+            </tr>
+             <tr>
+                <th>Lê Cường</th>
+                <th>8</th>
+                <th>9</th>
+            </tr>
+        </table>
+    </body>
+</html>
